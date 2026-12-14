@@ -1,0 +1,10 @@
+# Isolated lab bridge for Proxmox: /etc/network/interfaces snippet
+# No physical uplink, hub behavior for IDS visibility, jumbo frames for Security Onion.
+
+auto vmbr1
+iface vmbr1 inet manual
+    bridge-ports none
+    bridge-stp off
+    bridge-fd 0
+    bridge-ageing 0
+    mtu 9000
