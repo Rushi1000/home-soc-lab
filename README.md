@@ -4,7 +4,7 @@ A self-built Security Operations Center running on a 3-node Proxmox cluster. An 
 
 > Built to practice the real SOC analyst workflow end to end: generate malicious traffic, detect it, and investigate it down to the packet.
 
-![Security Onion catching an nmap vulnerability scan: 359 alerts, 344 critical/high](screenshots/02-alerts-overview-359-alerts.jpg)
+![Kali attacks, Security Onion detects: 1,104 alerts, 490 critical/high](screenshots/linkedin-home-soc.png)
 
 ## Architecture
 
