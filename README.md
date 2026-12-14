@@ -4,8 +4,7 @@ A self-built Security Operations Center running on a 3-node Proxmox cluster. An 
 
 > Built to practice the real SOC analyst workflow end to end: generate malicious traffic, detect it, and investigate it down to the packet.
 
-<!-- Add your hero screenshot here, e.g. the Alerts page lighting up during a scan -->
-<!-- ![Security Onion alerts during an nmap scan](screenshots/alerts.png) -->
+![Security Onion catching an nmap vulnerability scan: 359 alerts, 344 critical/high](screenshots/02-alerts-overview-359-alerts.jpg)
 
 ## Architecture
 
@@ -49,7 +48,7 @@ A self-built Security Operations Center running on a 3-node Proxmox cluster. An 
 
 | # | Attack | Tool | What Security Onion shows |
 |---|---|---|---|
-| 1 | Port scan | `nmap` | _to be filled in_ |
+| 1 | Port and vulnerability scan | `nmap --script=default,vuln` | 359 Suricata alerts in 22 seconds, 344 critical/high |
 | 2 | SSH brute force | `hydra` | _to be filled in_ |
 | 3 | _next scenario_ | | |
 
